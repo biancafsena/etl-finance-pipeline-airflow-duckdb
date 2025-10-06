@@ -1,0 +1,8 @@
+base_path: .
+bronze_dir: data/bronze
+silver_dir: data/silver
+gold_dir: data/gold
+source_dir: data/source
+warehouse_path: warehouse/warehouse.duckdb
+partition_format: "dt=%Y-%m-%d"
+compression: zstd
